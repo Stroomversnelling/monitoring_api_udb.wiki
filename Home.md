@@ -10,4 +10,18 @@ Each company/contributor can work and make changes in their own branches if they
 # Current iteration
 At the moment we are working on the first iteration of the UDB. The goal is to define the minimum endpoints required for a client and the PDB to operate. The version as of writing this is 0.0.2: https://app.swaggerhub.com/apis/energiesprong/user/0.0.2
 
-Nick Dickinson is working on a client to test the UDB and these endpoints and will document findings in GitHub issues and provide tips on the wiki.
+The expectation is that the UDB will have a connection on the backend with the Auth server to manage users and contracts, connections, etc. will be added out of band by the UDB administrator.
+
+What is not included:
+* User management
+* Contract management
+* Connection management
+
+This minimum set is consistent with the goals of the API and shouldn't limit us at this point to conduct extensive testing.
+
+Nick Dickinson is working on:
+* Setting up an OAuth testing platform for UDB authentication (Auth0 service + JS customization of auth rules)
+* Setting up a minimal Python-Flask API for the UDB based on this YAML with a relation DB backend (probably sqlite)
+* Setting up a Python and/or SPA client to test the UDB and these endpoints
+
+He will document findings in GitHub issues and provide tips on the wiki.
